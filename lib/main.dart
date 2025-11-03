@@ -1,3 +1,4 @@
+import 'package:artist_card/pages/main_page.dart';
 import 'package:flutter/material.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
@@ -26,7 +27,7 @@ class MyApp extends StatelessWidget {
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.indigo),
         useMaterial3: true,
       ),
-      home: const MyApp(), // 👈 this is your UI page
+      home: const MainPage(), // 👈 this is your UI page
     );
   }
 }
